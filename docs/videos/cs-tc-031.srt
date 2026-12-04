@@ -1,0 +1,44 @@
+1
+00:00:21,993 --> 00:00:27,053
+Bonjour, avez-vous une chemise plus grande, s'il vous plaît ?
+Hello, do you have a larger shirt, please?
+
+2
+00:00:28,053 --> 00:00:33,425
+Oui, bien sûr. J'en ai une plus grande.
+Yes, of course. I have a larger one.
+
+3
+00:00:35,025 --> 00:00:39,869
+Merci. La chemise est trop petite.
+Thank you. The shirt is too small.
+
+4
+00:00:41,269 --> 00:00:46,089
+D'accord. Voici une autre chemise.
+All right. Here's another shirt.
+
+5
+00:00:58,131 --> 00:01:00,839
+Je peux la prendre ?
+Can I take it?
+
+6
+00:01:01,839 --> 00:01:06,851
+Oui, bien sûr. Elle est plus grande.
+Yes, of course. It's bigger.
+
+7
+00:01:08,251 --> 00:01:12,879
+Elle est parfaite. Combien coûte-t-elle ?
+It's perfect. How much does it cost?
+
+8
+00:01:12,979 --> 00:01:16,047
+Elle coûte dix euros.
+It costs ten euros.
+
+9
+00:01:17,647 --> 00:01:20,859
+Je la prends, merci.
+I'll take it, thank you.

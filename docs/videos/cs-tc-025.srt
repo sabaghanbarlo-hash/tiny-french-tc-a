@@ -1,0 +1,44 @@
+1
+00:00:21,873 --> 00:00:26,069
+Bonjour, le menu, s'il vous plaît.
+Hello, the menu, please.
+
+2
+00:00:27,469 --> 00:00:30,849
+Bonjour, voici le menu.
+Hello, here is the menu.
+
+3
+00:00:32,249 --> 00:00:35,437
+Vous avez un plat avec du poisson ?
+Do you have a dish with fish?
+
+4
+00:00:36,437 --> 00:00:40,489
+Oui, nous avons du poisson et du poulet.
+Yes, we have fish and chicken.
+
+5
+00:00:52,531 --> 00:00:55,599
+Le poisson est-il épicé ?
+Is the fish spicy?
+
+6
+00:00:56,999 --> 00:01:02,251
+Non, il n'est pas épicé. Il est très bon.
+No, it is not spicy. It is very good.
+
+7
+00:01:03,651 --> 00:01:07,151
+Et le dessert, s'il vous plaît ?
+And dessert, please?
+
+8
+00:01:09,451 --> 00:01:13,623
+Un gâteau au chocolat, ou un yaourt.
+A chocolate cake, or a yogurt.
+
+9
+00:01:15,223 --> 00:01:18,723
+Je prends le gâteau, merci.
+I'll have the cake, thank you.
