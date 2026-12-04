@@ -1,0 +1,44 @@
+1
+00:00:21,705 --> 00:00:26,357
+Bonjour, comment avoir une carte, s'il vous plaît ?
+Hello, how can I get a card, please?
+
+2
+00:00:27,757 --> 00:00:32,673
+Bonjour. Il faut remplir un document.
+Hello. You have to fill out a form.
+
+3
+00:00:34,073 --> 00:00:37,573
+Je peux remplir le document ici ?
+Can I fill out the form here?
+
+4
+00:00:38,573 --> 00:00:42,409
+Oui, vous pouvez le remplir ici.
+Yes, you can fill it out here.
+
+5
+00:00:54,451 --> 00:00:56,871
+C'est gratuit ?
+Is it free?
+
+6
+00:00:57,871 --> 00:01:01,083
+Oui, c'est gratuit.
+Yes, it's free.
+
+7
+00:01:02,483 --> 00:01:05,815
+Je peux avoir la carte aujourd'hui ?
+Can I get the card today?
+
+8
+00:01:05,915 --> 00:01:09,319
+Oui, voici la carte.
+Yes, here is the card.
+
+9
+00:01:10,919 --> 00:01:13,627
+Merci beaucoup !
+Thank you very much!

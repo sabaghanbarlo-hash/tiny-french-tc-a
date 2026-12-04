@@ -1,0 +1,44 @@
+1
+00:00:22,197 --> 00:00:26,681
+Bonjour, je voudrais un pain, s'il vous plaît.
+Hello, I would like a loaf of bread, please.
+
+2
+00:00:28,081 --> 00:00:32,613
+Bonjour. Un pain, oui.
+Hello. A loaf of bread, yes.
+
+3
+00:00:34,813 --> 00:00:37,185
+Il est frais ?
+Is it fresh?
+
+4
+00:00:38,185 --> 00:00:41,709
+Oui, il est frais aujourd'hui.
+Yes, it's fresh today.
+
+5
+00:00:55,151 --> 00:00:57,859
+Combien coûte le pain ?
+How much does the bread cost?
+
+6
+00:00:58,859 --> 00:01:01,999
+Un euro, s'il vous plaît.
+One euro, please.
+
+7
+00:01:03,599 --> 00:01:07,771
+Voilà. Merci beaucoup.
+There you are. Thank you very much.
+
+8
+00:01:09,371 --> 00:01:13,471
+Merci. Bonne journée !
+Thank you. Have a nice day!
+
+9
+00:01:14,871 --> 00:01:18,059
+Au revoir, madame.
+Goodbye, ma'am.

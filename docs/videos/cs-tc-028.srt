@@ -1,0 +1,44 @@
+1
+00:00:21,609 --> 00:00:26,981
+Bonjour, je voudrais un déjeuner à emporter, s'il vous plaît.
+Hello, I’d like a lunch to go, please.
+
+2
+00:00:28,381 --> 00:00:33,897
+Bonjour ! Vous voulez du poulet ou du fromage ?
+Hello! Would you like chicken or cheese?
+
+3
+00:00:34,897 --> 00:00:38,253
+Du poulet, s'il vous plaît.
+Chicken, please.
+
+4
+00:00:39,653 --> 00:00:42,553
+Avec de la salade ?
+With some salad?
+
+5
+00:00:55,895 --> 00:00:59,971
+Oui, et une bouteille d'eau, merci.
+Yes, and a bottle of water, thank you.
+
+6
+00:01:00,971 --> 00:01:05,887
+Bien sûr. Vous voulez aussi un dessert ?
+Of course. Would you also like a dessert?
+
+7
+00:01:07,487 --> 00:01:12,667
+Non, merci. Combien coûte le déjeuner ?
+No, thank you. How much does the lunch cost?
+
+8
+00:01:12,767 --> 00:01:15,955
+Huit euros, s'il vous plaît.
+Eight euros, please.
+
+9
+00:01:16,055 --> 00:01:20,827
+Voilà. Merci, au revoir.
+Here you go. Thank you, goodbye.

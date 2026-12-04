@@ -1,0 +1,44 @@
+1
+00:00:21,705 --> 00:00:26,789
+Bonjour, je voudrais rendre le T-shirt, s'il vous plaît.
+Hello, I would like to return the T-shirt, please.
+
+2
+00:00:28,189 --> 00:00:34,329
+Bonjour. Bien sûr. Il est trop petit ?
+Hello. Of course. Is it too small?
+
+3
+00:00:35,329 --> 00:00:38,541
+Oui, il est trop petit.
+Yes, it is too small.
+
+4
+00:00:39,941 --> 00:00:43,249
+Vous voulez un autre T-shirt ?
+Would you like another T-shirt?
+
+5
+00:00:55,491 --> 00:01:00,359
+Non, merci, je préfère récupérer l'argent.
+No, thank you. I prefer to get my money back.
+
+6
+00:01:01,759 --> 00:01:06,627
+D'accord. Vous avez payé par carte ?
+All right. Did you pay by card?
+
+7
+00:01:07,627 --> 00:01:10,647
+Oui, par carte.
+Yes, by card.
+
+8
+00:01:11,647 --> 00:01:14,115
+Voilà l'argent.
+Here is the money.
+
+9
+00:01:15,715 --> 00:01:20,199
+Merci beaucoup. Au revoir.
+Thank you very much. Goodbye.
