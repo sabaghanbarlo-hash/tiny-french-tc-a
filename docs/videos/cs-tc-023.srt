@@ -1,0 +1,44 @@
+1
+00:00:21,441 --> 00:00:26,765
+Bonjour, Marinette. Tu veux manger ici ?
+Hello, Marinette. Do you want to eat here?
+
+2
+00:00:28,165 --> 00:00:34,521
+Bonjour, Adrien. Oui, je prends le poisson avec du riz.
+Hello, Adrien. Yes, I’ll have fish with rice.
+
+3
+00:00:35,521 --> 00:00:39,261
+Je préfère les pâtes avec du fromage.
+I prefer pasta with cheese.
+
+4
+00:00:41,061 --> 00:00:45,305
+C'est bon. Tu veux une boisson ?
+That’s good. Do you want a drink?
+
+5
+00:00:59,147 --> 00:01:03,439
+Oui, je voudrais de l'eau, s'il vous plaît.
+Yes, I’d like some water, please.
+
+6
+00:01:04,839 --> 00:01:08,747
+Et pour le dessert, tu veux un gâteau ?
+And for dessert, do you want a cake?
+
+7
+00:01:10,347 --> 00:01:14,135
+Je ne veux pas de dessert, merci.
+I don’t want dessert, thank you.
+
+8
+00:01:15,535 --> 00:01:21,075
+D'accord. Alors, je prends une salade aussi.
+All right. Then I’ll have a salad too.
+
+9
+00:01:22,075 --> 00:01:26,943
+Très bien. Nous pouvons commander maintenant.
+Very good. We can order now.

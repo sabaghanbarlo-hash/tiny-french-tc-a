@@ -1,0 +1,44 @@
+1
+00:00:21,753 --> 00:00:27,557
+Bonjour, pardon. Où est la gare, s'il vous plaît ?
+Hello, excuse me. Where is the train station, please?
+
+2
+00:00:28,957 --> 00:00:36,273
+Bonjour. Allez tout droit. Au carrefour, tournez à gauche.
+Hello. Go straight. At the intersection, turn left.
+
+3
+00:00:37,673 --> 00:00:40,501
+La gare est loin d'ici ?
+Is the train station far from here?
+
+4
+00:00:41,901 --> 00:00:45,113
+Non, elle est près du pont.
+No, it's near the bridge.
+
+5
+00:00:57,155 --> 00:00:59,935
+Je peux aller à pied ?
+Can I go on foot?
+
+6
+00:01:00,935 --> 00:01:03,691
+Oui, c'est près.
+Yes, it's nearby.
+
+7
+00:01:05,091 --> 00:01:08,375
+Et au carrefour, à gauche ?
+And at the intersection, to the left?
+
+8
+00:01:08,475 --> 00:01:13,127
+Oui, à gauche. La gare est là.
+Yes, to the left. The train station is there.
+
+9
+00:01:14,727 --> 00:01:19,187
+Merci beaucoup. Au revoir !
+Thank you very much. Goodbye!

@@ -1,0 +1,44 @@
+1
+00:00:20,985 --> 00:00:26,573
+Bonjour, pardon, où est le distributeur, s'il vous plaît ?
+Hello, excuse me, where is the ATM, please?
+
+2
+00:00:27,973 --> 00:00:33,657
+Bonjour. Il y a un distributeur près de la banque.
+Hello. There’s an ATM near the bank.
+
+3
+00:00:35,057 --> 00:00:37,597
+C'est loin d'ici ?
+Is it far from here?
+
+4
+00:00:38,997 --> 00:00:43,769
+Non, c'est tout près. Allez tout droit.
+No, it’s very close. Go straight.
+
+5
+00:00:55,811 --> 00:00:59,167
+Puis, je tourne à gauche ?
+Then, do I turn left?
+
+6
+00:01:00,167 --> 00:01:04,243
+Oui, au coin, tournez à gauche.
+Yes, at the corner, turn left.
+
+7
+00:01:05,843 --> 00:01:11,215
+Merci beaucoup. Je peux retirer de l'argent là-bas ?
+Thank you very much. Can I withdraw money there?
+
+8
+00:01:11,315 --> 00:01:17,551
+Oui, bien sûr. Le distributeur est devant la banque.
+Yes, of course. The ATM is in front of the bank.
+
+9
+00:01:17,651 --> 00:01:21,055
+Parfait, merci beaucoup.
+Perfect, thank you very much.
