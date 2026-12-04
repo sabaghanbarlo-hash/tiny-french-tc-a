@@ -1,0 +1,44 @@
+1
+00:00:21,465 --> 00:00:26,717
+Bonjour, pardon, où est la pharmacie, s'il vous plaît ?
+Hello, excuse me, where is the pharmacy, please?
+
+2
+00:00:28,117 --> 00:00:34,137
+Bonjour. La pharmacie est près d'ici, à droite.
+Hello. The pharmacy is near here, on the right.
+
+3
+00:00:35,537 --> 00:00:38,101
+Elle est loin d'ici ?
+Is it far from here?
+
+4
+00:00:39,501 --> 00:00:42,713
+Non, elle est près d'ici.
+No, it’s near here.
+
+5
+00:00:54,755 --> 00:00:57,535
+Je peux aller à pied ?
+Can I walk there?
+
+6
+00:00:58,535 --> 00:01:02,971
+Oui, allez tout droit, puis à droite.
+Yes, go straight ahead, then turn right.
+
+7
+00:01:04,371 --> 00:01:07,823
+La pharmacie est ouverte aujourd'hui ?
+Is the pharmacy open today?
+
+8
+00:01:07,923 --> 00:01:11,015
+Oui, elle est ouverte.
+Yes, it’s open.
+
+9
+00:01:12,615 --> 00:01:16,211
+Merci beaucoup, au revoir.
+Thank you very much, goodbye.

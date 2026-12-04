@@ -1,0 +1,44 @@
+1
+00:00:21,465 --> 00:00:28,541
+Allô, bonsoir. Je voudrais réserver une table pour deux, s'il vous plaît.
+Hello, good evening. I’d like to reserve a table for two, please.
+
+2
+00:00:29,941 --> 00:00:34,713
+Bonsoir. Quand souhaitez-vous réserver ?
+Good evening. When would you like to reserve?
+
+3
+00:00:35,713 --> 00:00:40,269
+Pour demain soir, à sept heures, s'il vous plaît.
+For tomorrow evening, at seven, please.
+
+4
+00:00:41,269 --> 00:00:46,065
+Oui, demain à sept heures, pour deux personnes ?
+Yes, tomorrow at seven, for two people?
+
+5
+00:00:57,707 --> 00:01:03,487
+Oui, merci. Vous avez une table près de la fenêtre ?
+Yes, thank you. Do you have a table near the window?
+
+6
+00:01:04,487 --> 00:01:11,011
+Oui, bien sûr. Je vous réserve une table près de la fenêtre.
+Yes, of course. I’ll reserve you a table near the window.
+
+7
+00:01:12,611 --> 00:01:18,079
+Parfait, merci beaucoup. À demain soir.
+Perfect, thank you very much. See you tomorrow evening.
+
+8
+00:01:19,479 --> 00:01:24,683
+Avec plaisir, monsieur. Au revoir !
+My pleasure, sir. Goodbye!
+
+9
+00:01:26,183 --> 00:01:28,627
+Au revoir !
+Goodbye!
