@@ -1,0 +1,44 @@
+1
+00:00:21,729 --> 00:00:26,237
+Bonjour, je voudrais payer, s'il vous plaît.
+Hello, I’d like to pay, please.
+
+2
+00:00:27,637 --> 00:00:32,649
+Bonjour. Vous payez avec la carte ?
+Hello. Are you paying by card?
+
+3
+00:00:33,649 --> 00:00:37,821
+Oui, avec la carte, s'il vous plaît.
+Yes, by card, please.
+
+4
+00:00:38,821 --> 00:00:42,009
+Le prix est de dix euros.
+The price is ten euros.
+
+5
+00:00:53,651 --> 00:00:58,111
+D'accord. Je peux payer ici ?
+Okay. Can I pay here?
+
+6
+00:00:59,111 --> 00:01:02,131
+Oui, bien sûr.
+Yes, of course.
+
+7
+00:01:03,531 --> 00:01:05,903
+Voilà.
+There you go.
+
+8
+00:01:07,503 --> 00:01:11,603
+Merci. Au revoir !
+Thank you. Goodbye!
+
+9
+00:01:13,203 --> 00:01:16,439
+Merci, au revoir !
+Thank you, goodbye!

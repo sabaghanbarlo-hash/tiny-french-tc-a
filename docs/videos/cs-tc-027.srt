@@ -1,0 +1,44 @@
+1
+00:00:21,993 --> 00:00:28,901
+Bonjour, madame. Je voudrais un plat sans fromage, s'il vous plaît.
+Hello, ma’am. I’d like a dish without cheese, please.
+
+2
+00:00:30,301 --> 00:00:37,065
+Bonjour, monsieur. Bien sûr, je prépare un plat sans fromage.
+Hello, sir. Of course, I’ll prepare a dish without cheese.
+
+3
+00:00:38,665 --> 00:00:43,389
+Merci. Je ne mange pas de fromage.
+Thank you. I don’t eat cheese.
+
+4
+00:00:44,789 --> 00:00:50,257
+D'accord. Vous préférez le riz ou les pâtes ?
+All right. Do you prefer rice or pasta?
+
+5
+00:01:02,299 --> 00:01:06,351
+Je préfère le riz, avec une salade.
+I prefer rice, with a salad.
+
+6
+00:01:09,451 --> 00:01:13,527
+Très bien. Et une boisson ?
+Very good. And a drink?
+
+7
+00:01:13,627 --> 00:01:16,839
+De l'eau, s'il vous plaît.
+Water, please.
+
+8
+00:01:17,839 --> 00:01:22,227
+Voilà. Le plat arrive bientôt.
+There you are. The dish will arrive soon.
+
+9
+00:01:23,827 --> 00:01:27,423
+Merci beaucoup, c'est parfait.
+Thank you very much, it’s perfect.

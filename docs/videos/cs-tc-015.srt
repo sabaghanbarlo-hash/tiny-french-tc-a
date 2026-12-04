@@ -1,0 +1,44 @@
+1
+00:00:21,465 --> 00:00:26,453
+Bonjour, je voudrais envoyer un colis, s'il vous plaît.
+Hello, I would like to send a package, please.
+
+2
+00:00:27,853 --> 00:00:32,841
+Bonjour. Où voulez-vous envoyer le colis ?
+Hello. Where would you like to send the package?
+
+3
+00:00:33,841 --> 00:00:37,461
+Pour la France, s'il vous plaît.
+To France, please.
+
+4
+00:00:38,861 --> 00:00:42,529
+Vous pouvez poster le colis ici.
+You can post the package here.
+
+5
+00:00:54,571 --> 00:00:57,759
+Combien, s'il vous plaît ?
+How much, please?
+
+6
+00:00:59,159 --> 00:01:02,395
+Deux euros, s'il vous plaît.
+Two euros, please.
+
+7
+00:01:03,795 --> 00:01:07,055
+Je peux payer avec la carte ?
+Can I pay by card?
+
+8
+00:01:08,055 --> 00:01:11,075
+Oui, bien sûr.
+Yes, of course.
+
+9
+00:01:12,675 --> 00:01:15,911
+Merci, au revoir.
+Thank you, goodbye.

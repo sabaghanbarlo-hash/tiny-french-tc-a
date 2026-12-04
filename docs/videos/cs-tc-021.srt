@@ -1,0 +1,44 @@
+1
+00:00:23,477 --> 00:00:28,153
+Bonjour, je voudrais un café, s'il vous plaît.
+Hello, I would like a coffee, please.
+
+2
+00:00:29,553 --> 00:00:34,157
+Bonjour. Un café avec du lait ?
+Hello. A coffee with milk?
+
+3
+00:00:35,157 --> 00:00:39,017
+Oui, avec du lait, merci.
+Yes, with milk, thank you.
+
+4
+00:00:40,417 --> 00:00:43,317
+Vous voulez du sucre ?
+Would you like sugar?
+
+5
+00:00:56,059 --> 00:01:00,063
+Merci. Ça suffit.
+Thank you. That's enough.
+
+6
+00:01:01,463 --> 00:01:05,851
+Très bien. Vous le voulez ici ?
+Very good. Would you like it here?
+
+7
+00:01:06,851 --> 00:01:10,639
+Oui, ici, s'il vous plaît.
+Yes, here, please.
+
+8
+00:01:11,639 --> 00:01:15,235
+Ça fait un euro, s'il vous plaît.
+That will be one euro, please.
+
+9
+00:01:16,835 --> 00:01:20,071
+Merci, au revoir.
+Thank you, goodbye.
