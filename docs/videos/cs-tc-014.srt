@@ -1,0 +1,44 @@
+1
+00:00:21,465 --> 00:00:26,477
+Bonjour, pardon, où est le parc, s'il vous plaît ?
+Hello, excuse me, where is the park, please?
+
+2
+00:00:27,977 --> 00:00:33,109
+Bonjour ! Le parc est près du centre-ville.
+Hello! The park is near the city center.
+
+3
+00:00:34,509 --> 00:00:37,673
+Je peux aller au parc à pied ?
+Can I walk to the park?
+
+4
+00:00:38,673 --> 00:00:43,397
+Oui, allez tout droit, puis tournez à gauche.
+Yes, go straight, then turn left.
+
+5
+00:00:55,439 --> 00:00:57,979
+C'est loin d'ici ?
+Is it far from here?
+
+6
+00:00:59,379 --> 00:01:03,983
+Non, c'est près d'ici, devant le grand arbre.
+No, it's near here, in front of the big tree.
+
+7
+00:01:05,383 --> 00:01:09,243
+Alors, je tourne à gauche après le pont ?
+So, do I turn left after the bridge?
+
+8
+00:01:10,243 --> 00:01:15,015
+Oui, le parc est là. Bonne journée !
+Yes, the park is there. Have a good day!
+
+9
+00:01:16,615 --> 00:01:20,259
+Merci beaucoup, au revoir !
+Thank you very much, goodbye!

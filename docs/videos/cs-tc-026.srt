@@ -1,0 +1,44 @@
+1
+00:00:21,165 --> 00:00:25,385
+Pardon, l’addition, s’il vous plaît.
+Excuse me, the bill, please.
+
+2
+00:00:26,385 --> 00:00:30,173
+Oui, l’addition, s’il vous plaît.
+Yes, the bill, please.
+
+3
+00:00:31,573 --> 00:00:35,865
+Vous pouvez apporter l’addition, s’il vous plaît ?
+Could you bring the bill, please?
+
+4
+00:00:37,265 --> 00:00:40,189
+Nous payons ensemble ?
+Are we paying together?
+
+5
+00:00:51,831 --> 00:00:55,691
+Oui, je peux payer avec la carte.
+Yes, I can pay by card.
+
+6
+00:00:57,091 --> 00:01:00,879
+Et moi, je paie avec des espèces.
+And I’ll pay in cash.
+
+7
+00:01:02,279 --> 00:01:05,659
+Le pourboire est compris dans le prix ?
+Is the tip included in the price?
+
+8
+00:01:05,759 --> 00:01:08,923
+Peut-être, je ne sais pas.
+Maybe, I don’t know.
+
+9
+00:01:10,523 --> 00:01:13,759
+Merci, au revoir.
+Thank you, goodbye.

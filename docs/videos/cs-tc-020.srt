@@ -1,0 +1,44 @@
+1
+00:00:21,321 --> 00:00:24,965
+Bonjour, vous cherchez la gare ?
+Hello, are you looking for the station?
+
+2
+00:00:25,965 --> 00:00:30,041
+Oui, pardon, où est la gare ?
+Yes, excuse me, where is the station?
+
+3
+00:00:31,441 --> 00:00:35,517
+Allez tout droit, puis tournez à gauche.
+Go straight ahead, then turn left.
+
+4
+00:00:37,117 --> 00:00:41,409
+Merci. C'est loin d'ici ?
+Thank you. Is it far from here?
+
+5
+00:00:53,451 --> 00:00:58,535
+Non, c'est près d'ici. Vous pouvez marcher.
+No, it's near here. You can walk.
+
+6
+00:00:59,535 --> 00:01:02,987
+Je vais à la gare, alors.
+I'm going to the station, then.
+
+7
+00:01:03,987 --> 00:01:08,087
+Oui, tout droit, puis à gauche.
+Yes, straight ahead, then left.
+
+8
+00:01:09,687 --> 00:01:13,163
+D'accord, merci beaucoup !
+All right, thank you very much!
+
+9
+00:01:14,563 --> 00:01:19,023
+Avec plaisir. Au revoir !
+My pleasure. Goodbye!
